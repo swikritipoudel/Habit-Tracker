@@ -1,0 +1,21 @@
+body {
+  font-family: Arial;
+  background: #f4f4f4;
+}
+
+.container {
+  width: 400px;
+  margin: 50px auto;
+  background: white;
+  padding: 20px;
+}
+
+li {
+  margin: 10px 0;
+}
+
+
+.completed{
+    text-decoration: line-through;
+    color: gray;
+}

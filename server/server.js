@@ -39,10 +39,10 @@ app.put("/habits/:id", async (req, res) => {
     res.json(habit)
 })
 
-app.delete("/habits/:id", async (req,res)=>{
+app.delete("/habits/:id", async (req, res) => {
     await Habit.findByIdAndDelete(req.params.id)
 
-    res.json({ message: "Habit deleted"})
+    res.json({ message: "Habit deleted" })
 })
 
 app.listen(5000, ()=>{
